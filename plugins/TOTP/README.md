@@ -1,4 +1,4 @@
-# MantisBT - TOTP Plugin
+# 🐛 MantisBT - TOTP Plugin
 
 **Version 1.1.0** *Compatible with MantisBT 2.X*
 
@@ -219,3 +219,30 @@ mantis_plugin_TOTP_totp (
 ---
 
 *Based on [MantisBT-TOTP-Plugin](https://github.com/be-ys-cloud/MantisBT-TOTP-Plugin) by BeYs Cloud. New version by [Cristobal Montenegro](https://github.com/cristobalmontenegro)*
+
+---
+
+## ☕ Support me / Apóyame
+
+**EN:** If any of this was useful, you can buy me a coffee. Thanks for the support!
+
+**ES:** Si te resultó útil, puedes invitarme un café. ¡Gracias por el apoyo!
+
+<p align="center">
+  <a href="https://ko-fi.com/cristobalmontenegro" target="_blank">
+    <img height="36" style="border:0px;height:36px;" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com" />
+  </a>
+</p>
+
+---
+
+## 👤 Author / Autoría
+
+**Cristóbal Montenegro**  
+GitHub: [@cristobalmontenegro](https://github.com/cristobalmontenegro)
+
+---
+
+## 📜 License / Licencia
+
+MIT — see [`LICENSE`](../../../LICENSE).
