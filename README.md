@@ -1,4 +1,4 @@
-# MantisBT - Plugins
+# 🐛 MantisBT - Plugins
 
 Repositorio de plugins personalizados para [MantisBT](https://www.mantisbt.org/).
 
@@ -63,7 +63,30 @@ Custom plugins repository for [MantisBT](https://www.mantisbt.org/).
 - MantisBT 2.0.0 o superior
 - PHP 7.4.0+
 
-### Autores
+## 👤 Author / Autoría
 
-- **Cristobal Montenegro** - [cmc@socorropc.com](mailto:cmc@socorropc.com)
-- Ver créditos individuales de cada plugin para autores originales y contribuidores
+**EN:** Authored and maintained by **Cristóbal Montenegro**.  
+GitHub: [@cristobalmontenegro](https://github.com/cristobalmontenegro)
+
+**ES:** Autor y mantenimiento: **Cristóbal Montenegro**.  
+GitHub: [@cristobalmontenegro](https://github.com/cristobalmontenegro)
+
+---
+
+## ☕ Support me / Apóyame
+
+**EN:** If any of these plugins saved you time, you can buy me a coffee. Thanks for the support!
+
+**ES:** Si alguno de estos plugins te ahorró tiempo, puedes invitarme un café. ¡Gracias por el apoyo!
+
+<p align="center">
+  <a href="https://ko-fi.com/cristobalmontenegro" target="_blank">
+    <img height="36" style="border:0px;height:36px;" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com" />
+  </a>
+</p>
+
+---
+
+## 📜 License / Licencia
+
+MIT — see [`LICENSE`](./LICENSE).
