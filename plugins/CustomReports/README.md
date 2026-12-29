@@ -1,6 +1,6 @@
 # 🐛 MantisBT Custom Reports
 
-**Version 2.1.0** *Compatible with MantisBT 2.X*
+**Version 2.1.1** *Compatible with MantisBT 2.X*
 
 **Author:** Cristobal Montenegro ([@cristobalmontenegro](https://github.com/cristobalmontenegro)) / Based on the work of Vincent Sels
 
@@ -105,6 +105,7 @@ Después de la instalación, haz clic en el nombre del plugin en **Administrar P
 
 ### Change Log / Historial de Cambios
 
+-   **2.1.1:** — Create the reports table on install or upgrade if it is missing. Preserve existing reports across upgrades and reinstalls.
 -   **2.1.0:** Security hardening — CSRF validation, SQL keyword blocking, date sanitization. Fixed HTML typo, replaced hardcoded Spanish strings. Added smart filter and column sorting.
 -   **2.0.5:** Added smart filter UI, column sorting, AJAX-based period toggle.
 -   **2.0.0:** Major rewrite with dual threshold system, report management CRUD, CSV export.
@@ -140,4 +141,4 @@ GitHub: [@cristobalmontenegro](https://github.com/cristobalmontenegro)
 
 ## 📜 License / Licencia
 
-MIT — see [`LICENSE`](../../../LICENSE).
+MIT — see [`LICENSE`](../../LICENSE).
