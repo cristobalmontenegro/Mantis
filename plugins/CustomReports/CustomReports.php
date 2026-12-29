@@ -4,7 +4,7 @@ class CustomReportsPlugin extends MantisPlugin {
         $this->name = 'Custom Reports';
         $this->description = 'Reportes SQL personalizados.';
         $this->page = 'config_page';
-        $this->version = '2.1.0';
+        $this->version = '2.1.1';
         $this->requires = array( 'MantisCore' => '2.0.0' );
         $this->author = 'Cristobal Montenegro / Based on the work of Vincent Sels';
     }
@@ -20,6 +20,20 @@ class CustomReportsPlugin extends MantisPlugin {
         return array(
             'admin_threshold' => ADMINISTRATOR,
             'view_custom_reports_threshold' => DEVELOPER,
+        );
+    }
+
+    function install() {
+        // MantisBT retains schema versions across uninstall/reinstall.
+        if ( (int)plugin_config_get( 'schema', -1 ) >= 0 && !db_table_exists( plugin_table( 'reports' ) ) ) {
+            plugin_config_set( 'schema', -1 );
+        }
+        return true;
+    }
+
+    function schema() {
+        return array(
+            0 => array( 'UpdateFunction', 'customreports_create_reports_table' ),
         );
     }
 
@@ -44,4 +58,25 @@ class CustomReportsPlugin extends MantisPlugin {
             );
         }
     }
+}
+
+// MantisBT calls install_<name> for an UpdateFunction before plugin init().
+function install_customreports_create_reports_table() {
+    global $g_db;
+
+    $t_table = plugin_table( 'reports' );
+    // Earlier installations may already have a manually created reports table.
+    if ( db_table_exists( $t_table ) ) {
+        return 2;
+    }
+
+    $t_dict = NewDataDictionary( $g_db );
+    $t_sql = $t_dict->CreateTableSQL( $t_table, "
+        id              I       UNSIGNED NOTNULL AUTOINCREMENT PRIMARY,
+        name            C(255)  NOTNULL,
+        view_threshold  I2      NOTNULL DEFAULT '" . ADMINISTRATOR . "',
+        query           XL      NOTNULL,
+        include_period  L       NOTNULL DEFAULT '0'
+    " );
+    return $t_dict->ExecuteSQLArray( $t_sql );
 }
